@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import FAQAccordion, { faqs } from '@/components/FAQAccordion';
+import FAQAccordion from '@/components/FAQAccordion';
+import { faqs } from '@/lib/faqData';
 
 export const metadata: Metadata = {
   title: 'FAQ – Taxi Services in Goa | EzyGoa Taxi Services',
