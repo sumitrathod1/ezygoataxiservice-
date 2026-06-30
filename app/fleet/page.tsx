@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -26,20 +27,6 @@ const breadcrumbSchema = {
 };
 
 const fleet = [
-  {
-    name: 'Hatchback',
-    seats: 4,
-    luggage: '1–2 Bags',
-    fuel: 'Petrol / CNG',
-    ac: true,
-    idealFor: 'Solo travellers, couples, short rides',
-    badge: 'Economy',
-    badgeColor: 'bg-slate-100 text-slate-700',
-    image: '/images/hatchback.jpg',
-    description:
-      'Our hatchback option is perfect for budget-conscious travellers or solo passengers with light luggage. Compact, fuel-efficient, and easy to navigate Goa\'s narrower lanes.',
-    highlights: ['Most affordable option', 'Ideal for city rides', 'Easy parking at busy spots'],
-  },
   {
     name: 'Sedan – Maruti Dzire',
     seats: 4,
@@ -77,28 +64,56 @@ const fleet = [
     idealFor: 'Premium transfers, large families, long trips',
     badge: 'Premium',
     badgeColor: 'bg-brand-gold/10 text-brand-amber',
-    image: '/images/innova.jpg',
+    image: '/images/innova-crysta.jpg',
     description:
       'The Toyota Innova Crysta is the gold standard for premium cab travel in Goa. Spacious, powerful, and comfortable even on long journeys to South Goa or beyond. Seats 6–7 passengers.',
     highlights: ['Premium comfort', 'Powerful diesel engine', 'Best for long distances'],
   },
   {
-    name: 'Mini Bus',
-    seats: 12,
-    luggage: 'Large group luggage',
+  name: 'Mini Bus',
+  seats: '12/17/20',
+  luggage: 'Large group luggage',
+  fuel: 'Diesel',
+  ac: true,
+  idealFor: 'Corporate groups, wedding parties, family trips, sightseeing tours',
+  badge: 'Group Travel',
+  badgeColor: 'bg-purple-100 text-purple-700',
+  image: '/images/tempo-traveller-17.jpg',
+  description:
+    'Our air-conditioned mini buses are available in 12, 17, and 20-seater configurations, making them suitable for airport transfers, Goa sightseeing, corporate travel, wedding transportation, family vacations, school trips, and group tours. Comfortable seating, ample luggage space, and experienced drivers ensure a convenient travel experience.',
+  highlights: [
+    'Available in 12, 17 & 20-seater options',
+    'Fully air-conditioned',
+    'Ample luggage space',
+    'Ideal for group tours & events',
+    'Experienced professional drivers',
+    'Suitable for airport transfers & sightseeing'
+  ],
+},
+  {
+    name: 'Force Urbania',
+    seats: 17,
+    luggage: 'Medium to large luggage capacity',
     fuel: 'Diesel',
     ac: true,
-    idealFor: 'Corporate groups, wedding parties, large tours',
-    badge: 'Group Travel',
-    badgeColor: 'bg-purple-100 text-purple-700',
-    image: '/images/minibus.jpg',
+    idealFor: 'Airport transfers, family trips, corporate travel, weddings, sightseeing',
+    badge: 'Premium',
+    badgeColor: 'bg-amber-100 text-amber-700',
+    image: '/images/urbania.jpg',
     description:
-      'Our mini bus seats up to 12 passengers and is ideal for corporate outings, wedding party transfers, or group sightseeing tours. Contact us for group booking rates.',
-    highlights: ['Seats up to 12', 'Ideal for group tours', 'Competitive group rates'],
+      'Travel across Goa in the premium Force Urbania, designed for comfortable group transportation. With spacious seating, powerful air conditioning, and a modern cabin, it is ideal for airport transfers, sightseeing tours, corporate travel, wedding transportation, and family vacations.',
+    highlights: [
+      'Seats up to 17 passengers',
+      'Comfortable reclining seats',
+      'Fully air-conditioned cabin',
+      'Ample luggage space',
+      'Professional chauffeur',
+      'Suitable for long-distance travel'
+    ],
   },
   {
     name: 'Bus',
-    seats: 20,
+    seats: '20+',
     luggage: 'Large capacity',
     fuel: 'Diesel',
     ac: true,
@@ -152,11 +167,21 @@ export default function FleetPage() {
               <article key={vehicle.name} className="card overflow-hidden group">
                 {/* Image */}
                 <div className="relative h-52 bg-gradient-to-br from-slate-100 to-slate-200 overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <svg className="w-28 h-28 text-slate-300 group-hover:text-slate-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={0.8} d="M8 7h8m-8 4h8m-4 4l-4 4m4-4l4 4M3 17l1-6h16l1 6H3z" />
-                    </svg>
-                  </div>
+                  {vehicle.image ? (
+                    <Image
+                      src={vehicle.image}
+                      alt={vehicle.name}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    />
+                  ) : (
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <svg className="w-28 h-28 text-slate-300 group-hover:text-slate-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={0.8} d="M8 7h8m-8 4h8m-4 4l-4 4m4-4l4 4M3 17l1-6h16l1 6H3z" />
+                      </svg>
+                    </div>
+                  )}
                   <span className={`absolute top-3 left-3 text-xs font-semibold px-3 py-1 rounded-full ${vehicle.badgeColor}`}>
                     {vehicle.badge}
                   </span>
@@ -207,7 +232,7 @@ export default function FleetPage() {
                     className="btn-whatsapp w-full justify-center text-sm py-2.5"
                   >
                     <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                     </svg>
                     Book this Vehicle
                   </a>

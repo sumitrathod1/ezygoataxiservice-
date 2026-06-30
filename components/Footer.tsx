@@ -1,20 +1,23 @@
 import Link from 'next/link';
 
-const services = [
-  'Airport Transfers',
-  'Railway Transfers',
-  'Sightseeing Tours',
-  'City Tours',
-  'Point-to-Point Rides',
-  'Family Outings',
-  'Special Occasions',
-  'Tour Packages',
+const serviceLinks = [
+  { href: '/services/mopa-airport-taxi/', label: 'Mopa Airport Taxi' },
+  { href: '/services/dabolim-airport-taxi/', label: 'Dabolim Airport Taxi' },
+  { href: '/services/railway-transfers/', label: 'Railway Transfers' },
+  { href: '/services/tempo-traveller-hire/', label: 'Tempo Traveller Hire' },
+  { href: '/services/', label: 'All Services' },
+];
+
+const sightseeingLinks = [
+  { href: '/sightseeing/north-goa/', label: 'North Goa Tour' },
+  { href: '/sightseeing/south-goa/', label: 'South Goa Tour' },
+  { href: '/sightseeing/dudhsagar/', label: 'Dudhsagar Waterfall' },
+  { href: '/sightseeing/', label: 'All Sightseeing' },
 ];
 
 const quickLinks = [
   { href: '/', label: 'Home' },
   { href: '/about/', label: 'About Us' },
-  { href: '/services/', label: 'Services' },
   { href: '/fleet/', label: 'Our Fleet' },
   { href: '/faq/', label: 'FAQ' },
   { href: '/contact/', label: 'Contact Us' },
@@ -30,19 +33,17 @@ export default function Footer() {
   return (
     <footer className="bg-brand-dark text-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 lg:grid-cols-3 gap-10 mb-12">
           {/* Brand column */}
-          <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 mb-4" aria-label="EzyGoa Taxi Services">
-              <div className="w-10 h-10 bg-brand-navy rounded-xl flex items-center justify-center">
-                <svg className="w-6 h-6 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7h8m-8 4h8m-4 4l-4 4m4-4l4 4M3 17l1-6h16l1 6H3z" />
-                </svg>
-              </div>
-              <div>
-                <span className="text-xl font-bold text-white leading-none block">EzyGoa</span>
-                <span className="text-xs text-brand-sky font-medium tracking-wide block">TAXI SERVICES</span>
-              </div>
+          <div className="xl:col-span-1 lg:col-span-1">
+            <Link href="/" className="inline-flex mb-4" aria-label="EzyGoa Taxi Services">
+              <img
+                src="/images/EzyGoa-Taxi-Services-Logo.svg"
+                alt="EzyGoa Taxi Services"
+                className="h-14 w-auto rounded-lg bg-white p-1"
+                width={56}
+                height={56}
+              />
             </Link>
             <p className="text-sm text-slate-400 mb-5 leading-relaxed">
               Best city tours and taxi services in Goa. Available 24×7 for airport transfers, sightseeing, and point-to-point rides across Goa.
@@ -79,10 +80,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-slate-400 hover:text-white transition-colors hover:translate-x-1 inline-block"
-                  >
+                  <Link href={link.href} className="text-sm text-slate-400 hover:text-white transition-colors hover:translate-x-1 inline-block">
                     {link.label}
                   </Link>
                 </li>
@@ -94,13 +92,24 @@ export default function Footer() {
           <div>
             <h3 className="text-white font-semibold text-sm uppercase tracking-wider mb-4">Our Services</h3>
             <ul className="space-y-2">
-              {services.map((service) => (
-                <li key={service}>
-                  <Link
-                    href="/services/"
-                    className="text-sm text-slate-400 hover:text-white transition-colors"
-                  >
-                    {service}
+              {serviceLinks.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-sm text-slate-400 hover:text-white transition-colors hover:translate-x-1 inline-block">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Sightseeing */}
+          <div>
+            <h3 className="text-white font-semibold text-sm uppercase tracking-wider mb-4">Sightseeing</h3>
+            <ul className="space-y-2">
+              {sightseeingLinks.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-sm text-slate-400 hover:text-white transition-colors hover:translate-x-1 inline-block">
+                    {link.label}
                   </Link>
                 </li>
               ))}
@@ -154,11 +163,7 @@ export default function Footer() {
             </p>
             <nav className="flex flex-wrap items-center gap-4" aria-label="Legal navigation">
               {legalLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="text-xs text-slate-500 hover:text-slate-300 transition-colors"
-                >
+                <Link key={link.href} href={link.href} className="text-xs text-slate-500 hover:text-slate-300 transition-colors">
                   {link.label}
                 </Link>
               ))}

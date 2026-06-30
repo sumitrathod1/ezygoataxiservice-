@@ -40,6 +40,10 @@ const services = [
       'Advance booking with instant WhatsApp confirmation',
       'Available for early morning and late-night flights',
     ],
+    childLinks: [
+      { href: '/services/mopa-airport-taxi/', label: 'Mopa (GOX) Airport Taxi →' },
+      { href: '/services/dabolim-airport-taxi/', label: 'Dabolim (GOI) Airport Taxi →' },
+    ],
     keywords: 'Mopa airport taxi, Dabolim airport cab, Goa airport transfer',
   },
   {
@@ -55,6 +59,9 @@ const services = [
       'Luggage assistance included',
       'Drop-off to any Goa hotel, resort, or address',
       'Budget-friendly rates for groups',
+    ],
+    childLinks: [
+      { href: '/services/railway-transfers/', label: 'Railway Transfer Details →' },
     ],
     keywords: 'Madgao railway taxi, Vasco station cab, Karmali railway transfer, Thivim taxi',
   },
@@ -72,7 +79,31 @@ const services = [
       'Heritage tours: Old Goa churches, spice plantations',
       'Sunset & evening sightseeing packages',
     ],
+    childLinks: [
+      { href: '/sightseeing/north-goa/', label: 'North Goa Tour →' },
+      { href: '/sightseeing/south-goa/', label: 'South Goa Tour →' },
+      { href: '/sightseeing/dudhsagar/', label: 'Dudhsagar Waterfall Trip →' },
+    ],
     keywords: 'Goa sightseeing cab, Goa city tour taxi, North Goa tour, South Goa tour',
+  },
+  {
+    slug: 'tempo-traveller-hire',
+    title: 'Tempo Traveller Hire',
+    subtitle: '12, 17, 20-Seater & Force Urbania',
+    icon: '🚌',
+    description:
+      'Need a large vehicle for your group? EzyGoa offers 12-seater, 17-seater, 20-seater Tempo Travellers and the premium Force Urbania for group airport transfers, sightseeing tours, weddings, corporate travel, and outstation journeys. All vehicles are fully air-conditioned.',
+    features: [
+      '12, 17, 20-seater Tempo Travellers available',
+      'Force Urbania — luxury push-back seats with USB charging',
+      'Full-day hire, half-day, or outstation multi-day',
+      'Ideal for groups, weddings & corporate events',
+      'Contact us for current group rates',
+    ],
+    childLinks: [
+      { href: '/services/tempo-traveller-hire/', label: 'Tempo Traveller Details →' },
+    ],
+    keywords: 'Tempo Traveller hire Goa, group cab Goa, Force Urbania Goa',
   },
   {
     slug: 'point-to-point',
@@ -177,7 +208,7 @@ export default function ServicesPage() {
                     <h2 className="text-xl font-bold text-brand-navy mb-1">{service.title}</h2>
                     <p className="text-brand-sky text-sm font-medium mb-3">{service.subtitle}</p>
                     <p className="text-slate-600 text-sm leading-relaxed mb-5">{service.description}</p>
-                    <ul className="space-y-2">
+                    <ul className="space-y-2 mb-5">
                       {service.features.map((feat) => (
                         <li key={feat} className="flex items-start gap-2 text-sm text-slate-700">
                           <svg className="w-4 h-4 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -187,6 +218,15 @@ export default function ServicesPage() {
                         </li>
                       ))}
                     </ul>
+                    {service.childLinks && service.childLinks.length > 0 && (
+                      <div className="flex flex-wrap gap-2 pt-4 border-t border-slate-100">
+                        {service.childLinks.map((cl) => (
+                          <Link key={cl.href} href={cl.href} className="text-xs text-brand-blue font-medium hover:underline">
+                            {cl.label}
+                          </Link>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
               </article>

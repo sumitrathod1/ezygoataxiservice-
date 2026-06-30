@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import BookingForm from '@/components/BookingForm';
+import GoogleReviews from '@/components/GoogleReviews';
 
 export const metadata: Metadata = {
   title: 'EzyGoa Taxi Services – Best City Tours and Taxi Services in Goa',
@@ -52,21 +54,12 @@ const services = [
 
 const fleet = [
   {
-    name: 'Hatchback',
-    seats: '4 Passengers',
-    luggage: '1–2 Bags',
-    fuel: 'Petrol/CNG',
-    image: '/images/hatchback.jpg',
-    badge: 'Economy',
-    badgeColor: 'bg-slate-100 text-slate-700',
-  },
-  {
     name: 'Sedan – Maruti Dzire',
     seats: '4 Passengers',
     luggage: '2–3 Bags',
     fuel: 'Petrol/CNG',
     image: '/images/dzire.jpg',
-    badge: 'Popular',
+    badge: 'Most Popular',
     badgeColor: 'bg-brand-sky/10 text-brand-sky',
   },
   {
@@ -83,7 +76,7 @@ const fleet = [
     seats: '6–7 Passengers',
     luggage: '4–5 Bags',
     fuel: 'Diesel',
-    image: '/images/innova.jpg',
+    image: '/images/innova-crysta.jpg',
     badge: 'Premium',
     badgeColor: 'bg-brand-gold/10 text-brand-amber',
   },
@@ -125,27 +118,6 @@ const whyUs = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-  },
-];
-
-const testimonials = [
-  {
-    name: 'Priya Sharma',
-    location: 'Mumbai',
-    text: 'Absolutely seamless experience! Driver was at the Mopa airport 10 minutes early, vehicle was spotless, and the price was exactly as quoted. Will book again on my next Goa trip.',
-    rating: 5,
-  },
-  {
-    name: 'James Wilson',
-    location: 'UK',
-    text: 'Booked EzyGoa for a full-day sightseeing tour. The driver was knowledgeable, friendly, and took us to all the right spots. Highly recommended for tourists visiting Goa!',
-    rating: 5,
-  },
-  {
-    name: 'Rahul Mehta',
-    location: 'Bengaluru',
-    text: 'Used the Innova Crysta for a family trip of 6. Spacious, comfortable, on time. Best cab service in Goa — we tried two others before discovering EzyGoa.',
-    rating: 5,
   },
 ];
 
@@ -323,19 +295,20 @@ export default function HomePage() {
             <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">Our Vehicles</span>
             <h2 id="fleet-heading" className="section-heading mt-2">Choose Your Ride</h2>
             <p className="section-subheading mx-auto text-center">
-              From compact hatchbacks to premium SUVs and mini buses — pick the vehicle that fits your group and budget.
+              From comfortable sedans to premium SUVs — pick the vehicle that fits your group and budget.
             </p>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {fleet.map((vehicle) => (
               <div key={vehicle.name} className="card group hover:-translate-y-1 transition-all duration-300">
-                {/* Image placeholder */}
-                <div className="relative h-48 bg-gradient-to-br from-slate-100 to-slate-200 overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <svg className="w-24 h-24 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M8 7h8m-8 4h8m-4 4l-4 4m4-4l4 4M3 17l1-6h16l1 6H3z" />
-                    </svg>
-                  </div>
+                <div className="relative h-52 overflow-hidden bg-slate-100">
+                  <Image
+                    src={vehicle.image}
+                    alt={vehicle.name}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  />
                   <span className={`absolute top-3 left-3 text-xs font-semibold px-2.5 py-1 rounded-full ${vehicle.badgeColor}`}>
                     {vehicle.badge}
                   </span>
@@ -393,58 +366,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Testimonials ── */}
-      <section className="py-20 bg-brand-light" aria-labelledby="testimonials-heading">
+      {/* ── Google Reviews ── */}
+      <section className="py-20 bg-brand-light" aria-labelledby="google-reviews-heading">
         <div className="container-section">
-          <div className="text-center mb-14">
-            <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">Happy Customers</span>
-            <h2 id="testimonials-heading" className="section-heading mt-2">What Our Passengers Say</h2>
+          <div className="text-center mb-12">
+            <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">Google Reviews</span>
+            <h2 id="google-reviews-heading" className="section-heading mt-2">What Our Customers Say</h2>
             <p className="section-subheading mx-auto text-center">
-              Real reviews from real travellers who chose EzyGoa for their Goa taxi needs.
+              Real reviews from verified Google travellers who chose EzyGoa for their Goa taxi needs.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
-            {testimonials.map((review) => (
-              <div key={review.name} className="card p-6">
-                {/* Stars */}
-                <div className="flex gap-1 mb-4" aria-label={`${review.rating} out of 5 stars`}>
-                  {Array.from({ length: review.rating }).map((_, i) => (
-                    <svg key={i} className="w-5 h-5 text-brand-gold" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                    </svg>
-                  ))}
-                </div>
-                <blockquote>
-                  <p className="text-slate-700 text-sm leading-relaxed mb-4">&ldquo;{review.text}&rdquo;</p>
-                </blockquote>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-brand-navy rounded-full flex items-center justify-center text-white font-bold text-sm">
-                    {review.name.charAt(0)}
-                  </div>
-                  <div>
-                    <p className="font-semibold text-brand-navy text-sm">{review.name}</p>
-                    <p className="text-xs text-slate-500">{review.location}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="text-center">
-            <a
-              href="https://www.google.com/maps/search/EzyGoa+Taxi+Services+Mapusa+Goa"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-brand-blue font-semibold hover:text-brand-navy transition-colors"
-            >
-              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-              </svg>
-              See all our Google Reviews
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-              </svg>
-            </a>
-          </div>
+          <GoogleReviews />
         </div>
       </section>
 

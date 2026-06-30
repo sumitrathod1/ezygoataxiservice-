@@ -35,12 +35,11 @@ const locations = [
   'Dona Paula',
 ];
 
-const passengers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '10+'];
+const passengers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12+','17','20', '20+'];
 
 interface FormData {
   name: string;
   phone: string;
-  email: string;
   pickupDate: string;
   vehicle: string;
   passengers: string;
@@ -52,7 +51,6 @@ interface FormData {
 const initialFormData: FormData = {
   name: '',
   phone: '',
-  email: '',
   pickupDate: '',
   vehicle: '',
   passengers: '',
@@ -67,7 +65,6 @@ function buildWhatsAppMessage(data: FormData): string {
     ``,
     `*Name:* ${data.name}`,
     `*Phone:* ${data.phone}`,
-    `*Email:* ${data.email || 'N/A'}`,
     `*Pickup Date:* ${data.pickupDate}`,
     `*Vehicle:* ${data.vehicle}`,
     `*Passengers:* ${data.passengers}`,
@@ -151,21 +148,6 @@ export default function BookingForm({ compact = false }: { compact?: boolean }) 
             placeholder="+91 98765 43210"
             className="input-field"
             autoComplete="tel"
-          />
-        </div>
-
-        {/* Email */}
-        <div>
-          <label htmlFor="email" className="label">Email</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            value={formData.email}
-            onChange={handleChange}
-            placeholder="you@email.com"
-            className="input-field"
-            autoComplete="email"
           />
         </div>
 

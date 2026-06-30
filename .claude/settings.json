@@ -1,7 +1,14 @@
 {
   "permissions": {
+    "allow": [
+      "PowerShell(cd D:\\\\ezygoataxiservice; $job = Start-Job { Set-Location D:\\\\ezygoataxiservice; npm run dev 2>&1 }; Start-Sleep -Seconds 12; Receive-Job $job; Stop-Job $job; Remove-Job $job)",
+      "PowerShell(cd D:\\\\ezygoataxiservice; $proc = Start-Process -FilePath \"npm\" -ArgumentList \"run dev\" -WorkingDirectory \"D:\\\\ezygoataxiservice\" -RedirectStandardOutput \"C:\\\\Temp\\\\dev-stdout.txt\" -RedirectStandardError \"C:\\\\Temp\\\\dev-stderr.txt\" -PassThru -NoNewWindow; Start-Sleep -Seconds 15; Get-Content \"C:\\\\Temp\\\\dev-stdout.txt\"; Get-Content \"C:\\\\Temp\\\\dev-stderr.txt\"; $proc.Kill\\(\\) 2>$null)",
+      "PowerShell(cd D:\\\\ezygoataxiservice; try { $r = Invoke-WebRequest -Uri \"http://localhost:3000/sightseeing/south-goa/\" -UseBasicParsing -TimeoutSec 10; \"Status: \" + $r.StatusCode; \"Body snippet: \" + $r.Content.Substring\\(0, [Math]::Min\\(500, $r.Content.Length\\)\\) } catch { \"Error: \" + $_.Exception.Message.Substring\\(0, [Math]::Min\\(300, $_.Exception.Message.Length\\)\\) })",
+      "PowerShell(cd D:\\\\ezygoataxiservice; try { $r = Invoke-WebRequest -Uri \"http://localhost:3000/sightseeing/south-goa/\" -UseBasicParsing -TimeoutSec 15; \"Status: \" + $r.StatusCode; $r.Content.Substring\\(0, 200\\) } catch [System.Net.WebException] { $resp = $_.Exception.Response; if \\($resp\\) { \"HTTP Status: \" + [int]$resp.StatusCode } else { \"Connection error\" } })"
+    ],
     "additionalDirectories": [
-      "D:\\ezygoataxiservice\\app"
+      "D:\\ezygoataxiservice\\app",
+      "D:\\ezygoataxiservice\\app\\services"
     ]
   }
 }
