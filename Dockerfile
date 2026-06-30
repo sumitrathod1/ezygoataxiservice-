@@ -20,6 +20,11 @@ ENV NEXT_TELEMETRY_DISABLED=1
 # Build the Next.js application
 RUN npm run build
 
+# Copy sharp into the standalone output.
+# Next.js file tracing misses native modules; copying explicitly is the reliable fix.
+RUN cp -r /app/node_modules/sharp /app/.next/standalone/node_modules/sharp && \
+    cp -r /app/node_modules/@img /app/.next/standalone/node_modules/@img 2>/dev/null || true
+
 # Production image — minimal footprint
 FROM base AS runner
 WORKDIR /app
