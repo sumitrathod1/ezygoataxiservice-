@@ -1,6 +1,6 @@
-import type { MetadataRoute } from 'next';
+﻿import type { MetadataRoute } from 'next';
 
-const SITE_URL = 'https://www.ezygoataxiservices.com';
+const SITE_URL = 'https://ezygoataxiservices.in';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     'Learn about EzyGoa Taxi Services — your trusted local taxi partner in Goa. Based in Mapusa, we offer 24×7 airport transfers, sightseeing tours, and reliable point-to-point rides across Goa.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/about/',
+    canonical: 'https://ezygoataxiservices.in/about/',
   },
   openGraph: {
     title: 'About EzyGoa Taxi Services – Mapusa, Goa',
     description:
       'Your trusted local taxi partner in Goa. 24×7 airport transfers, sightseeing tours, and reliable rides.',
-    url: 'https://www.ezygoataxiservices.com/about/',
+    url: 'https://ezygoataxiservices.in/about/',
   },
 };
 
@@ -20,8 +20,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ezygoataxiservices.com/' },
-    { '@type': 'ListItem', position: 2, name: 'About Us', item: 'https://www.ezygoataxiservices.com/about/' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ezygoataxiservices.in/' },
+    { '@type': 'ListItem', position: 2, name: 'About Us', item: 'https://ezygoataxiservices.in/about/' },
   ],
 };
 

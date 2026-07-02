@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import BookingForm from '@/components/BookingForm';
 import GoogleReviews from '@/components/GoogleReviews';
@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     'Contact EzyGoa Taxi Services to book a taxi in Goa. Call +91-7406008393, WhatsApp us, or use our online booking form. Based in Mapusa, available 24×7 across Goa.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/contact/',
+    canonical: 'https://ezygoataxiservices.in/contact/',
   },
   openGraph: {
     title: 'Contact EzyGoa Taxi Services – Book a Goa Taxi',
     description:
       'Book a taxi in Goa via phone, WhatsApp, or our online form. 24×7 service, based in Mapusa.',
-    url: 'https://www.ezygoataxiservices.com/contact/',
+    url: 'https://ezygoataxiservices.in/contact/',
   },
 };
 
@@ -22,8 +22,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ezygoataxiservices.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Contact', item: 'https://www.ezygoataxiservices.com/contact/' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ezygoataxiservices.in/' },
+    { '@type': 'ListItem', position: 2, name: 'Contact', item: 'https://ezygoataxiservices.in/contact/' },
   ],
 };
 
@@ -47,7 +47,7 @@ const localBusinessSchema = {
     longitude: 73.8091,
   },
   openingHours: 'Mo-Su 00:00-23:59',
-  url: 'https://www.ezygoataxiservices.com',
+  url: 'https://ezygoataxiservices.in',
   sameAs: [
     'https://www.instagram.com/ezygoataxiservices',
     'https://www.google.com/maps/search/EzyGoa+Taxi+Services+Mapusa+Goa',

@@ -1,4 +1,4 @@
-# Migration Checklist: WordPress → Next.js (EzyGoa Taxi Services)
+﻿# Migration Checklist: WordPress → Next.js (EzyGoa Taxi Services)
 
 This checklist ensures a **zero-downtime, zero-Google-Ads-disruption** migration from the old WordPress site to this new Next.js site.
 
@@ -53,7 +53,7 @@ npm run build
 ### 2.1 Deploy to Hetzner (staging)
 - [ ] Build Docker image: `docker build -t ezygoataxiservice:latest .`
 - [ ] Deploy to Hetzner server via Easypanel **without** pointing DNS yet.
-- [ ] Access the app via the server's IP address or a staging subdomain (e.g., `staging.ezygoataxiservices.com`).
+- [ ] Access the app via the server's IP address or a staging subdomain (e.g., `staging.ezygoataxiservices.in`).
 
 ### 2.2 Verify every route on staging
 Run each URL against the staging IP/subdomain and confirm HTTP 200:
@@ -89,7 +89,7 @@ curl -I $BASE/robots.txt
 ### 2.4 SEO validation on staging
 - [ ] Open each page and check `<title>` tag is unique and correct.
 - [ ] Verify `<meta name="description">` is present on every page.
-- [ ] Check canonical URL `<link rel="canonical">` points to `https://www.ezygoataxiservices.com/…` (not the staging URL).
+- [ ] Check canonical URL `<link rel="canonical">` points to `https://ezygoataxiservices.in/…` (not the staging URL).
 - [ ] Use Google's Rich Results Test on `/faq/` URL to validate FAQPage schema.
 - [ ] Use Google's Rich Results Test on `/` and `/contact/` for LocalBusiness schema.
 - [ ] Run Lighthouse on staging: target **90+ on mobile**.
@@ -99,7 +99,7 @@ curl -I $BASE/robots.txt
 ## Phase 3 — Go-Live (DNS switch)
 
 ### 3.1 Lower DNS TTL 24 hours before
-- [ ] In your DNS provider, set the A record TTL for `ezygoataxiservices.com` and `www.` to **60 seconds** (1 minute). Do this ~24 hours before the planned switch to speed up propagation.
+- [ ] In your DNS provider, set the A record TTL for `ezygoataxiservices.in` and `www.` to **60 seconds** (1 minute). Do this ~24 hours before the planned switch to speed up propagation.
 
 ### 3.2 Pause Google Ads (briefly — optional but safer)
 - [ ] Log into Google Ads.
@@ -109,17 +109,17 @@ curl -I $BASE/robots.txt
 ### 3.3 Switch DNS
 - [ ] Update the A record to point to your Hetzner server IP.
 - [ ] Update the www CNAME/A record similarly.
-- [ ] Confirm with: `nslookup ezygoataxiservices.com` (should return Hetzner IP within ~2 minutes).
+- [ ] Confirm with: `nslookup ezygoataxiservices.in` (should return Hetzner IP within ~2 minutes).
 
 ### 3.4 Enable SSL
 - [ ] Easypanel provisions SSL automatically. Verify `https://` works.
-- [ ] Confirm HTTP redirects to HTTPS: `curl -I http://www.ezygoataxiservices.com/` → `301` → `https://`.
+- [ ] Confirm HTTP redirects to HTTPS: `curl -I http://ezygoataxiservices.in/` → `301` → `https://`.
 
 ### 3.5 Verify live site
 ```bash
-curl -I https://www.ezygoataxiservices.com/
-curl -I https://www.ezygoataxiservices.com/services/
-curl -I https://www.ezygoataxiservices.com/contact/
+curl -I https://ezygoataxiservices.in/
+curl -I https://ezygoataxiservices.in/services/
+curl -I https://ezygoataxiservices.in/contact/
 # … repeat for all routes
 ```
 
@@ -136,13 +136,13 @@ curl -I https://www.ezygoataxiservices.com/contact/
 
 ### 4.1 Search Console
 - [ ] Add the new site to [Google Search Console](https://search.google.com/search-console) if not already.
-- [ ] Submit `https://www.ezygoataxiservices.com/sitemap.xml`.
+- [ ] Submit `https://ezygoataxiservices.in/sitemap.xml`.
 - [ ] Request indexing for the home page and key landing pages.
 
 ### 4.2 Monitor
 - [ ] Check Google Search Console → Coverage → No new errors for 7 days.
 - [ ] Check Google Analytics (if set up) for traffic continuity.
-- [ ] Monitor `robots.txt` is correctly allowing crawl: `https://www.ezygoataxiservices.com/robots.txt`.
+- [ ] Monitor `robots.txt` is correctly allowing crawl: `https://ezygoataxiservices.in/robots.txt`.
 
 ### 4.3 Keep WordPress running (read-only)
 - [ ] Do **not** delete the WordPress site for at least 30 days after migration.

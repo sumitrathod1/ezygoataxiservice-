@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Read the Terms and Conditions of EzyGoa Taxi Services. These terms govern the use of our taxi and tour services in Goa, India.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/terms-and-conditions/',
+    canonical: 'https://ezygoataxiservices.in/terms-and-conditions/',
   },
   robots: { index: false, follow: false },
 };

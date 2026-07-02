@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Script from 'next/script';
 import './globals.css';
 import Header from '@/components/Header';
@@ -7,7 +7,7 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 
 const GTM_ID = 'GTM-5QLP2X74';
 
-const SITE_URL = 'https://www.ezygoataxiservices.com';
+const SITE_URL = 'https://ezygoataxiservices.in';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

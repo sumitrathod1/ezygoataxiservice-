@@ -1,9 +1,9 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import ServicePageFAQ from '@/components/ServicePageFAQ';
 
-const SITE = 'https://www.ezygoataxiservices.com';
+const SITE = 'https://ezygoataxiservices.in';
 const WA_URL =
   'https://wa.me/917406008393?text=Hello%20EzyGoa%20Taxi%20Services%2C%20I%20would%20like%20to%20book%20a%20Dudhsagar%20Waterfall%20full-day%20trip';
 

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     'View EzyGoa\'s full fleet: Hatchback, Maruti Dzire, Ertiga MPV, Innova Crysta SUV, Mini Bus, and Bus. Well-maintained, air-conditioned vehicles for every group size and budget in Goa.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/fleet/',
+    canonical: 'https://ezygoataxiservices.in/fleet/',
   },
   openGraph: {
     title: 'EzyGoa Fleet – Taxi Vehicles in Goa',
     description:
       'Choose from Hatchback, Dzire, Ertiga, Innova Crysta, Mini Bus, or Bus for your Goa taxi needs.',
-    url: 'https://www.ezygoataxiservices.com/fleet/',
+    url: 'https://ezygoataxiservices.in/fleet/',
   },
 };
 
@@ -21,8 +21,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ezygoataxiservices.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Fleet', item: 'https://www.ezygoataxiservices.com/fleet/' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ezygoataxiservices.in/' },
+    { '@type': 'ListItem', position: 2, name: 'Fleet', item: 'https://ezygoataxiservices.in/fleet/' },
   ],
 };
 

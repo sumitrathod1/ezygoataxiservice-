@@ -1,4 +1,4 @@
-# EzyGoa Taxi Services
+﻿# EzyGoa Taxi Services
 
 **Best City Tours and Taxi Services in Goa**
 
@@ -91,7 +91,7 @@ Create `.env.local` for any runtime config:
 
 ```bash
 # Optional: your canonical domain
-NEXT_PUBLIC_SITE_URL=https://www.ezygoataxiservices.com
+NEXT_PUBLIC_SITE_URL=https://ezygoataxiservices.in
 ```
 
 No environment variables are required for basic operation.
@@ -119,7 +119,7 @@ docker push your-registry/ezygoataxiservice:latest
 2. Click **Create Service → App**.
 3. Select **Docker Image** and paste your image URL.
 4. Set **Port** to `3000`.
-5. Add domain: `ezygoataxiservices.com` and `www.ezygoataxiservices.com`.
+5. Add domain: `ezygoataxiservices.in` and `ezygoataxiservices.in`.
 6. Easypanel will automatically provision a **Let's Encrypt SSL certificate** via Caddy.
 7. Click **Deploy**.
 
@@ -130,16 +130,16 @@ If you prefer Nginx instead of Caddy, create `/etc/nginx/sites-available/ezygoat
 ```nginx
 server {
     listen 80;
-    server_name ezygoataxiservices.com www.ezygoataxiservices.com;
+    server_name ezygoataxiservices.in ezygoataxiservices.in;
     return 301 https://$host$request_uri;
 }
 
 server {
     listen 443 ssl http2;
-    server_name ezygoataxiservices.com www.ezygoataxiservices.com;
+    server_name ezygoataxiservices.in ezygoataxiservices.in;
 
-    ssl_certificate     /etc/letsencrypt/live/ezygoataxiservices.com/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/ezygoataxiservices.com/privkey.pem;
+    ssl_certificate     /etc/letsencrypt/live/ezygoataxiservices.in/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/ezygoataxiservices.in/privkey.pem;
 
     location / {
         proxy_pass         http://127.0.0.1:3000;
@@ -157,7 +157,7 @@ server {
 
 ```bash
 sudo ln -s /etc/nginx/sites-available/ezygoataxiservice /etc/nginx/sites-enabled/
-sudo certbot --nginx -d ezygoataxiservices.com -d www.ezygoataxiservices.com
+sudo certbot --nginx -d ezygoataxiservices.in -d ezygoataxiservices.in
 sudo nginx -t && sudo systemctl reload nginx
 ```
 
@@ -165,17 +165,17 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ```bash
 # Check all routes return 200
-curl -I https://www.ezygoataxiservices.com/
-curl -I https://www.ezygoataxiservices.com/about/
-curl -I https://www.ezygoataxiservices.com/services/
-curl -I https://www.ezygoataxiservices.com/fleet/
-curl -I https://www.ezygoataxiservices.com/contact/
-curl -I https://www.ezygoataxiservices.com/faq/
-curl -I https://www.ezygoataxiservices.com/privacy-policy/
-curl -I https://www.ezygoataxiservices.com/terms-and-conditions/
-curl -I https://www.ezygoataxiservices.com/cancellation-refund-policy/
-curl -I https://www.ezygoataxiservices.com/sitemap.xml
-curl -I https://www.ezygoataxiservices.com/robots.txt
+curl -I https://ezygoataxiservices.in/
+curl -I https://ezygoataxiservices.in/about/
+curl -I https://ezygoataxiservices.in/services/
+curl -I https://ezygoataxiservices.in/fleet/
+curl -I https://ezygoataxiservices.in/contact/
+curl -I https://ezygoataxiservices.in/faq/
+curl -I https://ezygoataxiservices.in/privacy-policy/
+curl -I https://ezygoataxiservices.in/terms-and-conditions/
+curl -I https://ezygoataxiservices.in/cancellation-refund-policy/
+curl -I https://ezygoataxiservices.in/sitemap.xml
+curl -I https://ezygoataxiservices.in/robots.txt
 ```
 
 ---

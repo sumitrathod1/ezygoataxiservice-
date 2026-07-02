@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import FAQAccordion from '@/components/FAQAccordion';
 import { faqs } from '@/lib/faqData';
@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     'Answers to common questions about booking a taxi in Goa with EzyGoa: payment methods, cancellation policy, airport transfers, fleet types, group bookings, and more.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/faq/',
+    canonical: 'https://ezygoataxiservices.in/faq/',
   },
   openGraph: {
     title: 'FAQ – EzyGoa Taxi Services in Goa',
     description:
       'Common questions about booking a taxi in Goa: payment, cancellation, airports, fleet, and group travel.',
-    url: 'https://www.ezygoataxiservices.com/faq/',
+    url: 'https://ezygoataxiservices.in/faq/',
   },
 };
 
@@ -37,8 +37,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ezygoataxiservices.com/' },
-    { '@type': 'ListItem', position: 2, name: 'FAQ', item: 'https://www.ezygoataxiservices.com/faq/' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ezygoataxiservices.in/' },
+    { '@type': 'ListItem', position: 2, name: 'FAQ', item: 'https://ezygoataxiservices.in/faq/' },
   ],
 };
 

@@ -1,8 +1,8 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 
-const SITE = 'https://www.ezygoataxiservices.com';
+const SITE = 'https://ezygoataxiservices.in';
 
 export const metadata: Metadata = {
   title: 'Goa Sightseeing Tours – North Goa, South Goa & Dudhsagar | EzyGoa',

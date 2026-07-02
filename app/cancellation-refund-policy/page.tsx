@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Read the Cancellation and Refund Policy of EzyGoa Taxi Services. Understand our cancellation charges, refund process, and how to cancel or modify a booking.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/cancellation-refund-policy/',
+    canonical: 'https://ezygoataxiservices.in/cancellation-refund-policy/',
   },
   robots: { index: false, follow: false },
 };

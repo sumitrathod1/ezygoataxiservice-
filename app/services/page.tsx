@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     'Explore EzyGoa\'s full range of taxi services in Goa: airport transfers from Mopa & Dabolim, railway transfers, sightseeing tours, city tours, family outings, and special occasion rides. Available 24×7.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/services/',
+    canonical: 'https://ezygoataxiservices.in/services/',
   },
   openGraph: {
     title: 'Goa Taxi Services – Airport, Railway, Sightseeing | EzyGoa',
     description:
       'Airport transfers, railway transfers, sightseeing tours, city tours, family outings — EzyGoa offers all taxi services across Goa, 24×7.',
-    url: 'https://www.ezygoataxiservices.com/services/',
+    url: 'https://ezygoataxiservices.in/services/',
   },
 };
 
@@ -20,8 +20,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ezygoataxiservices.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.ezygoataxiservices.com/services/' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ezygoataxiservices.in/' },
+    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://ezygoataxiservices.in/services/' },
   ],
 };
 

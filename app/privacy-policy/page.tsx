@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Read the Privacy Policy of EzyGoa Taxi Services. We are committed to protecting your personal information in compliance with applicable Indian law.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/privacy-policy/',
+    canonical: 'https://ezygoataxiservices.in/privacy-policy/',
   },
   robots: { index: false, follow: false },
 };

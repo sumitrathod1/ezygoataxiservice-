@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import BookingForm from '@/components/BookingForm';
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     'Book reliable, affordable taxi services in Goa 24×7. Airport transfers from Mopa & Dabolim, sightseeing tours, railway pickups, and point-to-point rides across Goa. Call +91-7406008393.',
   alternates: {
-    canonical: 'https://www.ezygoataxiservices.com/',
+    canonical: 'https://ezygoataxiservices.in/',
   },
 };
 
@@ -126,11 +126,11 @@ const localBusinessSchema = {
   '@type': ['LocalBusiness', 'TaxiService'],
   name: 'EzyGoa Taxi Services',
   description: 'Best city tours and taxi services in Goa. Airport transfers, sightseeing, railway transfers, and point-to-point rides available 24×7.',
-  url: 'https://www.ezygoataxiservices.com',
+  url: 'https://ezygoataxiservices.in',
   telephone: '+91-7406008393',
   email: 'ezygoataxiservices@gmail.com',
-  image: 'https://www.ezygoataxiservices.com/images/og-image.jpg',
-  logo: 'https://www.ezygoataxiservices.com/images/logo.png',
+  image: 'https://ezygoataxiservices.in/images/og-image.jpg',
+  logo: 'https://ezygoataxiservices.in/images/logo.png',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Bhatti Parra',
