@@ -234,7 +234,7 @@ export default function ContactPage() {
           <div className="text-center mb-10">
             <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">Google Reviews</span>
             <h2 id="contact-reviews-heading" className="text-3xl font-bold text-brand-navy mt-2 mb-3">
-              Trusted by Travellers
+              What Our Customers Say
             </h2>
             <p className="text-slate-600 max-w-xl mx-auto">
               See what our customers say about EzyGoa on Google.

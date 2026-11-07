@@ -4,14 +4,14 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'About Us – EzyGoa Taxi Services',
   description:
-    'Learn about EzyGoa Taxi Services — your trusted local taxi partner in Goa. Based in Mapusa, we offer airport transfers, sightseeing tours, and reliable point-to-point rides across Goa.',
+    'Learn about EzyGoa Taxi Services — your local taxi service in Goa, based in Mapusa. We offer airport transfers, sightseeing tours, and reliable point-to-point rides across Goa.',
   alternates: {
     canonical: 'https://ezygoataxiservices.in/about/',
   },
   openGraph: {
     title: 'About EzyGoa Taxi Services – Mapusa, Goa',
     description:
-      'Your trusted local taxi partner in Goa. Airport transfers, sightseeing tours, and reliable rides.',
+      'Your local taxi service in Goa, based in Mapusa. Airport transfers, sightseeing tours, and reliable rides.',
     url: 'https://ezygoataxiservices.in/about/',
   },
 };
@@ -66,7 +66,7 @@ export default function AboutPage() {
           </nav>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">About EzyGoa Taxi Services</h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            Your trusted local taxi partner in Goa.
+            Your local taxi service in Goa, based in Mapusa.
           </p>
         </div>
       </section>
@@ -82,7 +82,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-slate-600 leading-relaxed">
                 <p>
-                  EzyGoa Taxi Services was founded with one simple belief: every passenger deserves a comfortable, safe, and affordable ride through the beautiful state of Goa. Based in the heart of Mapusa, Bardez, we serve tourists, business travellers, and local residents with equal dedication.
+                  EzyGoa Taxi Services was founded with one simple belief: every passenger deserves a comfortable, safe ride through the beautiful state of Goa. Based in the heart of Mapusa, Bardez, we serve tourists, business travellers, and local residents with equal dedication.
                 </p>
                 <p>
                   Our drivers are experienced Goa locals who know every road — from the busy NH66 to the winding lanes of North Goa&rsquo;s villages. Whether you need an early-morning pickup from Mopa International Airport or a leisurely sunset sightseeing tour, EzyGoa is ready.
@@ -94,7 +94,7 @@ export default function AboutPage() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               {[
-                { value: '500+', label: 'Happy Passengers' },
+                { value: 'Airport & Station', label: 'Pickups' },
                 { value: 'Cash or UPI', label: 'Payment' },
                 { value: '6', label: 'Vehicle Types' },
                 { value: 'Goa', label: 'Full Coverage' },
@@ -145,7 +145,7 @@ export default function AboutPage() {
       <section className="py-20 bg-white" aria-labelledby="values-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">Our Promise</span>
+            <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">How We Work</span>
             <h2 id="values-heading" className="text-3xl md:text-4xl font-bold text-brand-navy mt-2 mb-4">
               The EzyGoa Commitment
             </h2>

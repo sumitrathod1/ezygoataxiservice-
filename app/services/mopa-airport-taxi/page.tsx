@@ -10,7 +10,7 @@ const WA_URL =
 export const metadata: Metadata = {
   title: 'Mopa Airport Taxi – Goa International Airport Transfer | EzyGoa',
   description:
-    'Book a reliable taxi to/from Mopa Goa International Airport (GOX). Airport transfers to Calangute, Baga, Anjuna, Panaji & all of Goa. Flight tracking included. Call +91-7406008393.',
+    'Book a taxi to/from Mopa Goa International Airport (GOX). Airport transfers to Calangute, Baga, Anjuna, Panaji & all of Goa. Flight tracking included. Call +91-7406008393.',
   alternates: { canonical: `${SITE}/services/mopa-airport-taxi/` },
   openGraph: {
     title: 'Mopa Airport Taxi – Goa International Airport Transfer',
@@ -117,7 +117,7 @@ export default function MopaAirportTaxiPage() {
             Mopa Airport Taxi – Goa International Airport Transfer
           </h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            Reliable taxi service to and from Mopa Goa International Airport (GOX) — with real-time flight tracking and meet-and-greet service.
+            Taxi service to and from Mopa Goa International Airport (GOX) — with real-time flight tracking and meet-and-greet service.
           </p>
         </div>
       </section>
@@ -142,7 +142,7 @@ export default function MopaAirportTaxiPage() {
 
               {/* Body Copy */}
               <div className="prose prose-slate max-w-none">
-                <h2 className="text-2xl font-bold text-brand-navy">Your Trusted Taxi Partner at Mopa Airport</h2>
+                <h2 className="text-2xl font-bold text-brand-navy">Your Taxi at Mopa Airport</h2>
                 <p className="text-slate-600 leading-relaxed">
                   Mopa Goa International Airport (IATA: GOX), inaugurated in late 2022, has quickly become the primary airport for North Goa travellers. Situated in the Pernem taluka near Mopa village, the airport serves direct flights from major Indian cities including Delhi, Mumbai, Bangalore, Hyderabad, and Kolkata, as well as international charter and scheduled services.
                 </p>

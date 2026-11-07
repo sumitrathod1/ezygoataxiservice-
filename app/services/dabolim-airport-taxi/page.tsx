@@ -10,7 +10,7 @@ const WA_URL =
 export const metadata: Metadata = {
   title: 'Dabolim Airport Taxi – Goa Airport Cab Transfer | EzyGoa',
   description:
-    'Book a taxi to/from Dabolim Airport (GOI) in Goa. Airport transfers to Panaji, Margao, South Goa beaches & North Goa. Flight tracking included. Call +91-7406008393.',
+    'Book a taxi to/from Dabolim Airport (GOI) in Goa. Airport transfers to Panaji, Margao & North Goa. Flight tracking included. Call +91-7406008393.',
   alternates: { canonical: `${SITE}/services/dabolim-airport-taxi/` },
   openGraph: {
     title: 'Dabolim Airport Taxi – Goa Airport Cab (GOI)',

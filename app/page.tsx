@@ -81,8 +81,8 @@ const fleet = [
 
 const whyUs = [
   {
-    title: 'Years of Expertise',
-    desc: 'Our experienced drivers know every road in Goa — from beach lanes to airport expressways.',
+    title: 'Local Drivers',
+    desc: 'Our drivers know Goa\'s roads — from beach lanes to airport expressways.',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
@@ -99,7 +99,7 @@ const whyUs = [
     ),
   },
   {
-    title: 'Best Pricing',
+    title: 'Clear Pricing',
     desc: 'Transparent, competitive fares with no hidden charges. Pay by cash or UPI — your choice.',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -108,7 +108,7 @@ const whyUs = [
     ),
   },
   {
-    title: 'Always On Time',
+    title: 'Planned Pickups',
     desc: 'Send your flight or train time and we plan your pickup. We monitor your flight and train, so we\'re there when you land.',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -196,8 +196,8 @@ export default function HomePage() {
                 in Goa
               </h1>
               <p className="text-lg text-white/85 mb-8 max-w-xl leading-relaxed">
-                From Mopa airport transfers to Goa sightseeing tours — EzyGoa Taxi Services delivers
-                safe, punctual, and affordable rides across all of Goa.
+                From Mopa airport transfers to Goa sightseeing tours — EzyGoa Taxi Services covers
+                airport, station and local rides across Goa.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
@@ -225,8 +225,8 @@ export default function HomePage() {
               {/* Stats */}
               <div className="flex flex-wrap gap-8 mt-10 pt-10 border-t border-white/20">
                 {[
-                  { value: 'Cash or UPI', label: 'Payment' },
-                  { value: 'Airport and Station', label: 'Pickups' },
+                  { value: 'Cash / UPI', label: 'Payment' },
+                  { value: 'Airport & Station', label: 'Pickups' },
                   { value: '6', label: 'Vehicle Types' },
                   { value: 'Goa-wide', label: 'Coverage' },
                 ].map((stat) => (

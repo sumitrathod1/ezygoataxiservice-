@@ -108,10 +108,10 @@ const services = [
   {
     slug: 'point-to-point',
     title: 'Point-to-Point Rides',
-    subtitle: 'Fast, Reliable Local Transport',
+    subtitle: 'Point-to-Point Local Rides',
     icon: '📍',
     description:
-      'Need a quick, reliable ride from one part of Goa to another? Our point-to-point taxi service covers every corner of the state — from Panaji to Canacona, from Mapusa to Margao. Book in advance or contact us for immediate availability.',
+      'Need a quick ride from one part of Goa to another? Our point-to-point taxi service covers every corner of the state — from Panaji to Canacona, from Mapusa to Margao. Book in advance or contact us for immediate availability.',
     features: [
       'Coverage across all of Goa',
       'Fixed, upfront pricing — no surge fares',
