@@ -5,9 +5,6 @@ import BookingForm from '@/components/BookingForm';
 import GoogleReviews from '@/components/GoogleReviews';
 
 export const metadata: Metadata = {
-  title: 'EzyGoa Taxi Services – Best City Tours and Taxi Services in Goa',
-  description:
-    'Book reliable, affordable taxi services in Goa 24×7. Airport transfers from Mopa & Dabolim, sightseeing tours, railway pickups, and point-to-point rides across Goa. Call +91-7406008393.',
   alternates: {
     canonical: 'https://ezygoataxiservices.in/',
   },
@@ -23,7 +20,7 @@ const services = [
   {
     icon: '🚂',
     title: 'Railway Transfers',
-    desc: 'Transfers from Madgao, Vasco, Karmali, and Thivim railway stations at all hours.',
+    desc: 'Transfers from Madgao, Vasco, Karmali, and Thivim railway stations.',
     emoji: true,
   },
   {
@@ -35,7 +32,7 @@ const services = [
   {
     icon: '📍',
     title: 'Point-to-Point Rides',
-    desc: 'Fast, metered point-to-point rides anywhere in Goa — no surprises on the bill.',
+    desc: 'Fast point-to-point rides anywhere in Goa — no surprises on the bill.',
     emoji: true,
   },
   {
@@ -112,7 +109,7 @@ const whyUs = [
   },
   {
     title: 'Always On Time',
-    desc: 'Punctuality is our promise. We monitor your flight and train, so we\'re there when you land.',
+    desc: 'Send your flight or train time and we plan your pickup. We monitor your flight and train, so we\'re there when you land.',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -125,7 +122,7 @@ const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': ['LocalBusiness', 'TaxiService'],
   name: 'EzyGoa Taxi Services',
-  description: 'Best city tours and taxi services in Goa. Airport transfers, sightseeing, railway transfers, and point-to-point rides available 24×7.',
+  description: 'Taxi service in Goa: Mopa and Dabolim airport pickups, Madgaon, Vasco, Thivim and Karmali station pickups, local rides and sightseeing.',
   url: 'https://ezygoataxiservices.in',
   telephone: '+91-7406008393',
   email: 'ezygoataxiservices@gmail.com',
@@ -144,7 +141,6 @@ const localBusinessSchema = {
     latitude: 15.5957,
     longitude: 73.8091,
   },
-  openingHours: 'Mo-Su 00:00-23:59',
   priceRange: '₹₹',
   areaServed: {
     '@type': 'State',
@@ -192,16 +188,16 @@ export default function HomePage() {
             <div className="text-white">
               <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm text-white text-sm font-medium px-4 py-2 rounded-full mb-6">
                 <span className="w-2 h-2 bg-brand-gold rounded-full animate-pulse" aria-hidden="true" />
-                Available 24 × 7 across Goa
+                Airport, station and local taxi
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                Best City Tours and{' '}
+                City Tours and{' '}
                 <span className="text-brand-gold">Taxi Services</span>{' '}
                 in Goa
               </h1>
               <p className="text-lg text-white/85 mb-8 max-w-xl leading-relaxed">
                 From Mopa airport transfers to Goa sightseeing tours — EzyGoa Taxi Services delivers
-                safe, punctual, and affordable rides across all of Goa, any time of day or night.
+                safe, punctual, and affordable rides across all of Goa.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
@@ -229,8 +225,8 @@ export default function HomePage() {
               {/* Stats */}
               <div className="flex flex-wrap gap-8 mt-10 pt-10 border-t border-white/20">
                 {[
-                  { value: '24/7', label: 'Service' },
-                  { value: '500+', label: 'Happy Clients' },
+                  { value: 'Cash or UPI', label: 'Payment' },
+                  { value: 'Airport and Station', label: 'Pickups' },
                   { value: '6', label: 'Vehicle Types' },
                   { value: 'Goa-wide', label: 'Coverage' },
                 ].map((stat) => (
@@ -268,7 +264,7 @@ export default function HomePage() {
             <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">What We Offer</span>
             <h2 id="services-heading" className="section-heading mt-2">Taxi Services Across Goa</h2>
             <p className="section-subheading mx-auto text-center">
-              Whether you need an airport pickup at midnight or a full-day sightseeing tour, EzyGoa has you covered with our complete range of taxi services.
+              Whether you need an airport pickup or a full-day sightseeing tour, EzyGoa has you covered with our complete range of taxi services.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -348,9 +344,6 @@ export default function HomePage() {
           <div className="text-center mb-14">
             <span className="text-brand-sky font-semibold text-sm uppercase tracking-wider">Why EzyGoa</span>
             <h2 id="why-us-heading" className="section-heading mt-2">The EzyGoa Difference</h2>
-            <p className="section-subheading mx-auto text-center">
-              Thousands of tourists and Goa residents trust EzyGoa for one reason: we always deliver.
-            </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {whyUs.map((item) => (
@@ -387,7 +380,7 @@ export default function HomePage() {
             Ready to Explore Goa?
           </h2>
           <p className="text-white/80 text-lg mb-8 max-w-2xl mx-auto">
-            Book your taxi now and travel in comfort. Available 24×7 for airport pickups, sightseeing, and every ride in between.
+            Book your taxi now and travel in comfort. Available for airport pickups, sightseeing, and every ride in between.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a

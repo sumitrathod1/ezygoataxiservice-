@@ -10,11 +10,11 @@ const WA_URL =
 export const metadata: Metadata = {
   title: 'Dabolim Airport Taxi – Goa Airport Cab Transfer | EzyGoa',
   description:
-    'Book a taxi to/from Dabolim Airport (GOI) in Goa. 24×7 airport transfers to Panaji, Margao, South Goa beaches & North Goa. Flight tracking included. Call +91-7406008393.',
+    'Book a taxi to/from Dabolim Airport (GOI) in Goa. Airport transfers to Panaji, Margao, South Goa beaches & North Goa. Flight tracking included. Call +91-7406008393.',
   alternates: { canonical: `${SITE}/services/dabolim-airport-taxi/` },
   openGraph: {
     title: 'Dabolim Airport Taxi – Goa Airport Cab (GOI)',
-    description: '24×7 taxi to/from Dabolim Goa Airport (GOI). All destinations covered — Panaji, Margao, beaches.',
+    description: 'Taxi to/from Dabolim Goa Airport (GOI). All destinations covered — Panaji, Margao, beaches.',
     url: `${SITE}/services/dabolim-airport-taxi/`,
     images: [{ url: '/images/dabolim-airport-taxi.jpg', alt: 'EzyGoa taxi at Dabolim Goa Airport' }],
   },
@@ -31,7 +31,7 @@ const faqItems = [
   },
   {
     q: 'What if my flight to Dabolim lands late at night?',
-    a: "We operate 24×7, so night arrivals are not a problem. There is no additional night surcharge. Your driver will wait at the arrivals gate — simply share your flight details when booking and we will track the flight live.",
+    a: "Share your flight details when booking and we will confirm your pickup and fare in advance. Your driver will wait at the arrivals gate, and we will track the flight live.",
   },
   {
     q: 'Can I book a return transfer from my hotel back to Dabolim Airport?',
@@ -89,7 +89,7 @@ export default function DabolimAirportTaxiPage() {
             Dabolim Airport Taxi – Goa Airport Cab Service (GOI)
           </h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            Comfortable, punctual taxi transfers to and from Dabolim Airport — covering all Goa destinations, with 24×7 availability and live flight tracking.
+            Comfortable, punctual taxi transfers to and from Dabolim Airport — covering all Goa destinations, with live flight tracking.
           </p>
         </div>
       </section>
@@ -204,7 +204,7 @@ export default function DabolimAirportTaxiPage() {
                   </a>
                 </div>
                 <ul className="mt-5 space-y-2 text-sm text-white/80">
-                  {['24×7 availability','Live flight tracking','Meet & greet with name board','South & North Goa covered','Fixed upfront fares'].map(f => (
+                  {['Airport pickups & drops','Live flight tracking','Meet & greet with name board','South & North Goa covered','Fixed upfront fares'].map(f => (
                     <li key={f} className="flex items-center gap-2">
                       <svg className="w-4 h-4 text-brand-gold flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/></svg>
                       {f}

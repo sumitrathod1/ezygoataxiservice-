@@ -4,6 +4,7 @@ import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import ClickTracking from '@/components/ClickTracking';
 
 const GTM_ID = 'GTM-5QLP2X74';
 
@@ -12,11 +13,11 @@ const SITE_URL = 'https://ezygoataxiservices.in';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'EzyGoa Taxi Services – Best City Tours and Taxi Services in Goa',
+    default: 'EzyGoa Taxi Services | Goa Airport, Station & Local Taxi',
     template: '%s | EzyGoa Taxi Services',
   },
   description:
-    'EzyGoa Taxi Services offers reliable, affordable taxi rides and city tours across Goa. Airport transfers, railway pickups, sightseeing tours, and point-to-point rides available 24×7.',
+    'Taxi service in Goa: Mopa and Dabolim airport pickups, Madgaon, Vasco, Thivim and Karmali station pickups, local rides and sightseeing.',
   keywords: [
     'taxi services in Goa',
     'Goa airport taxi',
@@ -47,9 +48,9 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: SITE_URL,
     siteName: 'EzyGoa Taxi Services',
-    title: 'EzyGoa Taxi Services – Best City Tours and Taxi Services in Goa',
+    title: 'EzyGoa Taxi Services | Goa Airport, Station & Local Taxi',
     description:
-      'Reliable, affordable taxi services in Goa. Airport transfers, sightseeing tours, railway pickups — 24×7 service. Book via WhatsApp instantly.',
+      'Taxi service in Goa: Mopa and Dabolim airport pickups, Madgaon, Vasco, Thivim and Karmali station pickups, local rides and sightseeing.',
     images: [
       {
         url: '/images/og-image.jpg',
@@ -61,9 +62,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'EzyGoa Taxi Services – Best City Tours and Taxi Services in Goa',
+    title: 'EzyGoa Taxi Services | Goa Airport, Station & Local Taxi',
     description:
-      'Reliable, affordable taxi services in Goa. Airport transfers, sightseeing tours, railway pickups — 24×7.',
+      'Taxi service in Goa: Mopa and Dabolim airport pickups, Madgaon, Vasco, Thivim and Karmali station pickups, local rides and sightseeing.',
     images: ['/images/og-image.jpg'],
   },
   verification: {
@@ -102,6 +103,7 @@ export default function RootLayout({
         <main className="flex-grow">{children}</main>
         <Footer />
         <WhatsAppButton />
+        <ClickTracking />
       </body>
       {/* GTM script — afterInteractive fires after hydration, non-blocking */}
       <Script id="gtm-init" strategy="afterInteractive">

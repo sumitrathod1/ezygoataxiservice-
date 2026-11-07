@@ -213,7 +213,7 @@ export default function NorthGoaSightseeingPage() {
                   river estuary is genuinely unforgettable.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  Your EzyGoa driver knows every back road and the best time to arrive at each spot
+                  Your EzyGoa driver knows the routes and when to arrive at each spot
                   to avoid crowds. The route is fully flexible — want more time at Anjuna or Baga?
                   Just say the word.
                 </p>

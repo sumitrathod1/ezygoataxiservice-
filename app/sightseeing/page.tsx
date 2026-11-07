@@ -7,7 +7,7 @@ const SITE = 'https://ezygoataxiservices.in';
 export const metadata: Metadata = {
   title: 'Goa Sightseeing Tours – North Goa, South Goa & Dudhsagar | EzyGoa',
   description:
-    'Book a Goa sightseeing tour by cab. Explore North Goa beaches and forts, South Goa churches and spice farms, or take a full-day Dudhsagar waterfall trip. 24×7 bookings — call +91-7406008393.',
+    'Book a Goa sightseeing tour by cab. Explore North Goa beaches and forts, South Goa churches and spice farms, or take a full-day Dudhsagar waterfall trip. Call +91-7406008393.',
   alternates: { canonical: `${SITE}/sightseeing/` },
   openGraph: {
     title: 'Goa Sightseeing Tours – EzyGoa Taxi Services',

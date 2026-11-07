@@ -1,7 +1,7 @@
 {
   "name": "EzyGoa Taxi Services",
   "short_name": "EzyGoa Taxi",
-  "description": "Best city tours and taxi services in Goa. Airport transfers, sightseeing, railway transfers — 24×7.",
+  "description": "Taxi service in Goa: Mopa and Dabolim airport pickups, Madgaon, Vasco, Thivim and Karmali station pickups, local rides and sightseeing.",
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",

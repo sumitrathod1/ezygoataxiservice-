@@ -46,7 +46,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm text-slate-400 mb-5 leading-relaxed">
-              Best city tours and taxi services in Goa. Available 24×7 for airport transfers, sightseeing, and point-to-point rides across Goa.
+              City tours and taxi services in Goa. Airport transfers, sightseeing, and point-to-point rides across Goa.
             </p>
             <div className="flex items-center gap-3">
               <a
@@ -149,7 +149,7 @@ export default function Footer() {
                 <svg className="w-4 h-4 text-brand-gold mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clipRule="evenodd" />
                 </svg>
-                <span className="text-sm text-slate-400">Available 24 × 7</span>
+                <span className="text-sm text-slate-400">Airport, station and local taxi</span>
               </li>
             </ul>
           </div>

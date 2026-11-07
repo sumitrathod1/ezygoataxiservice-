@@ -4,7 +4,7 @@ export const faqs = [
     questions: [
       {
         q: 'How do I book a taxi with EzyGoa?',
-        a: 'You can book a taxi in three easy ways: (1) Use our online booking form on the Contact or Home page — it opens WhatsApp with your details pre-filled. (2) WhatsApp us directly at +91-7406008393. (3) Call us at +91-7406008393, available 24×7.',
+        a: 'You can book a taxi in three easy ways: (1) Use our online booking form on the Contact or Home page — it opens WhatsApp with your details pre-filled. (2) WhatsApp us directly at +91-7406008393. (3) Call us at +91-7406008393.',
       },
       {
         q: 'How far in advance should I book?',
@@ -16,7 +16,7 @@ export const faqs = [
       },
       {
         q: 'Can I pre-book a taxi for early morning or late-night rides?',
-        a: 'Absolutely. We operate 24 hours a day, 7 days a week, including late nights, early mornings, and public holidays. There is no extra surcharge for odd-hour rides.',
+        a: 'Yes, you can request early-morning or late-night pickups when you book. We will confirm availability and the fare before your trip.',
       },
     ],
   },
@@ -33,7 +33,7 @@ export const faqs = [
       },
       {
         q: 'Are there any hidden charges?',
-        a: 'No. The fare quoted at the time of booking is the fare you pay. Tolls (if applicable) and parking fees are extra and will be clearly communicated. There are no hidden charges, fuel surcharges, or night charges unless specified.',
+        a: 'No. The fare quoted at the time of booking is the fare you pay. Tolls (if applicable) and parking fees are extra and will be clearly communicated. There are no hidden charges or fuel surcharges unless specified.',
       },
     ],
   },
@@ -50,7 +50,7 @@ export const faqs = [
       },
       {
         q: 'What if my flight or train is delayed?',
-        a: 'We monitor your flight and train arrivals in real time. If your flight or train is delayed, our driver will wait — there is no extra charge for the first 60 minutes of waiting. After that, a nominal waiting charge applies.',
+        a: 'We monitor your flight and train arrivals in real time. If your flight or train is delayed, we adjust your pickup time. Any waiting charges will be confirmed when you book.',
       },
       {
         q: 'Do you provide a meet-and-greet service at the airport?',

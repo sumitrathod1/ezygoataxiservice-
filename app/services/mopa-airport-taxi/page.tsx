@@ -10,19 +10,19 @@ const WA_URL =
 export const metadata: Metadata = {
   title: 'Mopa Airport Taxi – Goa International Airport Transfer | EzyGoa',
   description:
-    'Book a reliable taxi to/from Mopa Goa International Airport (GOX). 24×7 airport transfers to Calangute, Baga, Anjuna, Panaji & all of Goa. Flight tracking included. Call +91-7406008393.',
+    'Book a reliable taxi to/from Mopa Goa International Airport (GOX). Airport transfers to Calangute, Baga, Anjuna, Panaji & all of Goa. Flight tracking included. Call +91-7406008393.',
   alternates: { canonical: `${SITE}/services/mopa-airport-taxi/` },
   openGraph: {
     title: 'Mopa Airport Taxi – Goa International Airport Transfer',
     description:
-      '24×7 taxi transfers to/from Mopa Airport. Flight tracking, meet & greet, all Goa destinations covered.',
+      'Taxi transfers to/from Mopa Airport. Flight tracking, meet & greet, all Goa destinations covered.',
     url: `${SITE}/services/mopa-airport-taxi/`,
     images: [{ url: '/images/mopa-airport-taxi.jpg', alt: 'EzyGoa taxi at Mopa Goa International Airport' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Mopa Airport Taxi – EzyGoa',
-    description: '24×7 taxi transfers to/from Mopa Goa International Airport. Book via WhatsApp.',
+    description: 'Taxi transfers to/from Mopa Goa International Airport. Book via WhatsApp.',
   },
 };
 
@@ -33,7 +33,7 @@ const faqItems = [
   },
   {
     q: 'Do you wait if my flight is delayed?',
-    a: "Yes. We monitor your flight in real time. If your flight is delayed, your driver will be updated automatically and will wait at the arrivals hall — there is no additional charge for the first 60 minutes of flight-delay waiting. We will never leave you stranded.",
+    a: "Yes. We monitor your flight in real time. If your flight is delayed, your driver will be updated automatically and will wait at the arrivals hall. Any waiting charges will be confirmed when you book. We will never leave you stranded.",
   },
   {
     q: 'How do I identify my EzyGoa driver at Mopa Airport?',
@@ -69,7 +69,7 @@ const taxiServiceSchema = {
   '@context': 'https://schema.org',
   '@type': 'TaxiService',
   name: 'Mopa Airport Taxi – EzyGoa Taxi Services',
-  description: '24×7 taxi transfer service to and from Mopa Goa International Airport (GOX).',
+  description: 'Taxi transfer service to and from Mopa Goa International Airport (GOX).',
   provider: {
     '@type': 'LocalBusiness',
     name: 'EzyGoa Taxi Services',
@@ -117,7 +117,7 @@ export default function MopaAirportTaxiPage() {
             Mopa Airport Taxi – Goa International Airport Transfer
           </h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            24×7 reliable taxi service to and from Mopa Goa International Airport (GOX) — with real-time flight tracking and meet-and-greet service.
+            Reliable taxi service to and from Mopa Goa International Airport (GOX) — with real-time flight tracking and meet-and-greet service.
           </p>
         </div>
       </section>
@@ -147,7 +147,7 @@ export default function MopaAirportTaxiPage() {
                   Mopa Goa International Airport (IATA: GOX), inaugurated in late 2022, has quickly become the primary airport for North Goa travellers. Situated in the Pernem taluka near Mopa village, the airport serves direct flights from major Indian cities including Delhi, Mumbai, Bangalore, Hyderabad, and Kolkata, as well as international charter and scheduled services.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  EzyGoa Taxi Services provides seamless airport transfer to and from Mopa Airport around the clock — 24 hours a day, 365 days a year. Whether you land at 3 AM after a red-eye flight or depart on the last flight of the evening, our drivers are ready and waiting. We never charge extra for odd-hour rides.
+                  EzyGoa Taxi Services provides seamless airport transfer to and from Mopa Airport. Whether you land on a red-eye flight or depart on the last flight of the evening, share your flight time when you book and we will confirm your pickup and fare in advance.
                 </p>
 
                 <h2 className="text-2xl font-bold text-brand-navy mt-8">How Our Mopa Airport Transfer Works</h2>
@@ -241,7 +241,7 @@ export default function MopaAirportTaxiPage() {
                   </a>
                 </div>
                 <ul className="mt-5 space-y-2 text-sm text-white/80">
-                  {['24×7 availability','Real-time flight tracking','Meet & greet with name board','No hidden charges','AC vehicles'].map(f => (
+                  {['Airport pickups & drops','Real-time flight tracking','Meet & greet with name board','No hidden charges','AC vehicles'].map(f => (
                     <li key={f} className="flex items-center gap-2">
                       <svg className="w-4 h-4 text-brand-gold flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/></svg>
                       {f}

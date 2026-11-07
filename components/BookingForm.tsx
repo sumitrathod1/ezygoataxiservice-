@@ -113,7 +113,7 @@ export default function BookingForm({ compact = false }: { compact?: boolean }) 
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate aria-label="Taxi booking form">
+    <form onSubmit={handleSubmit} noValidate aria-label="Taxi booking form" data-track="booking-form">
       <div className={`grid gap-4 ${compact ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3'}`}>
         {/* Name */}
         <div>

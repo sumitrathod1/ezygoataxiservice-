@@ -10,11 +10,11 @@ const WA_URL =
 export const metadata: Metadata = {
   title: 'Goa Railway Station Taxi – Madgao, Vasco, Karmali & Thivim | EzyGoa',
   description:
-    'Taxi transfers from all Goa railway stations: Madgao, Vasco da Gama, Karmali (Old Goa) & Thivim. 24×7 railway pickup and drop service across Goa. Call +91-7406008393.',
+    'Taxi transfers from all Goa railway stations: Madgao, Vasco da Gama, Karmali (Old Goa) & Thivim. Railway pickup and drop service across Goa. Call +91-7406008393.',
   alternates: { canonical: `${SITE}/services/railway-transfers/` },
   openGraph: {
     title: 'Goa Railway Station Taxi – All 4 Stations Covered',
-    description: '24×7 taxi pickups from Madgao, Vasco, Karmali & Thivim railway stations. Train delays accommodated.',
+    description: 'Taxi pickups from Madgao, Vasco, Karmali & Thivim railway stations. Train delays accommodated.',
     url: `${SITE}/services/railway-transfers/`,
     images: [{ url: '/images/railway-transfer.jpg', alt: 'EzyGoa taxi at a Goa railway station' }],
   },
@@ -27,7 +27,7 @@ const faqItems = [
   },
   {
     q: 'What if my train arrives late at night?',
-    a: "We operate 24 hours a day, 7 days a week, including late-night and early-morning arrivals. There is no extra charge for off-hours. Share your train number when booking and we will monitor the live status to ensure the driver is there when you arrive.",
+    a: "Share your train number and arrival time when booking and we will confirm your pickup and fare in advance. We monitor the live train status to ensure the driver is there when you arrive.",
   },
   {
     q: 'How do I find my driver at a Goa railway station?',
@@ -109,7 +109,7 @@ export default function RailwayTransfersPage() {
             Goa Railway Station Taxi – Transfers From All 4 Stations
           </h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            Taxi pickups and drop-offs at Madgao, Vasco da Gama, Karmali, and Thivim railway stations — available 24×7 with train-delay accommodation.
+            Taxi pickups and drop-offs at Madgao, Vasco da Gama, Karmali, and Thivim railway stations — with train-delay accommodation.
           </p>
         </div>
       </section>
@@ -140,10 +140,10 @@ export default function RailwayTransfersPage() {
 
                 <h2 className="text-2xl font-bold text-brand-navy mt-8">Train Delay? No Problem</h2>
                 <p className="text-slate-600 leading-relaxed">
-                  Indian Railways schedules do not always go to plan. Delays of 30 minutes, an hour, or even longer are not uncommon. With EzyGoa, you never have to worry. When you share your train number at booking, our system tracks it live. Your driver is updated in real time, so they will be at the station when you arrive — not when you were originally scheduled to arrive. There are no additional waiting charges for the first 60 minutes beyond the scheduled arrival time.
+                  Indian Railways schedules do not always go to plan. Delays of 30 minutes, an hour, or even longer are not uncommon. With EzyGoa, you never have to worry. When you share your train number at booking, our system tracks it live. Your driver is updated in real time, so they will be at the station when you arrive — not when you were originally scheduled to arrive.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  Late-night arrivals are handled just the same as mid-afternoon ones. There is no surcharge for after-midnight or before-dawn pickups. Our drivers operate in shifts around the clock.
+                  For late-night or early-morning arrivals, mention your train time when you book and we will confirm the pickup and fare in advance.
                 </p>
 
                 <h2 className="text-2xl font-bold text-brand-navy mt-8">Which Station Should I Use?</h2>
@@ -213,7 +213,7 @@ export default function RailwayTransfersPage() {
                   </a>
                 </div>
                 <ul className="mt-5 space-y-2 text-sm text-white/80">
-                  {['24×7 — no night surcharge','Train delay monitoring','All 4 stations covered','Name board at exit','Luggage assistance'].map(f => (
+                  {['Station pickups & drops','Train delay monitoring','All 4 stations covered','Name board at exit','Luggage assistance'].map(f => (
                     <li key={f} className="flex items-center gap-2">
                       <svg className="w-4 h-4 text-brand-gold flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/></svg>
                       {f}

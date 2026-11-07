@@ -4,14 +4,14 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Taxi Services in Goa – Airport, Railway, Sightseeing & More',
   description:
-    'Explore EzyGoa\'s full range of taxi services in Goa: airport transfers from Mopa & Dabolim, railway transfers, sightseeing tours, city tours, family outings, and special occasion rides. Available 24×7.',
+    'Explore EzyGoa\'s full range of taxi services in Goa: airport transfers from Mopa & Dabolim, railway transfers, sightseeing tours, city tours, family outings, and special occasion rides.',
   alternates: {
     canonical: 'https://ezygoataxiservices.in/services/',
   },
   openGraph: {
     title: 'Goa Taxi Services – Airport, Railway, Sightseeing | EzyGoa',
     description:
-      'Airport transfers, railway transfers, sightseeing tours, city tours, family outings — EzyGoa offers all taxi services across Goa, 24×7.',
+      'Airport transfers, railway transfers, sightseeing tours, city tours, family outings — EzyGoa offers all taxi services across Goa.',
     url: 'https://ezygoataxiservices.in/services/',
   },
 };
@@ -117,7 +117,7 @@ const services = [
       'Fixed, upfront pricing — no surge fares',
       'Available for single rides and round trips',
       'Hourly rental options for half-day or full-day use',
-      'Night rides available at standard rates',
+      'Night rides on request',
     ],
     keywords: 'Goa taxi point to point, cab Mapusa, taxi Panaji, Goa local cab',
   },
@@ -191,7 +191,7 @@ export default function ServicesPage() {
             Taxi Services in Goa
           </h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            Airport transfers, sightseeing tours, railway pickups, and every ride in between — all available 24×7 across Goa.
+            Airport transfers, sightseeing tours, railway pickups, and every ride in between — across Goa.
           </p>
         </div>
       </section>

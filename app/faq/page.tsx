@@ -74,7 +74,7 @@ export default function FAQPage() {
           <div className="mt-16 bg-brand-light rounded-3xl p-8 text-center">
             <h2 className="text-2xl font-bold text-brand-navy mb-3">Still Have Questions?</h2>
             <p className="text-slate-600 mb-6">
-              Our team is available 24×7 to help with any queries about our taxi services in Goa.
+              Our team is happy to help with any queries about our taxi services in Goa.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

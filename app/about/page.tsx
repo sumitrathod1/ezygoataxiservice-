@@ -4,14 +4,14 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'About Us – EzyGoa Taxi Services',
   description:
-    'Learn about EzyGoa Taxi Services — your trusted local taxi partner in Goa. Based in Mapusa, we offer 24×7 airport transfers, sightseeing tours, and reliable point-to-point rides across Goa.',
+    'Learn about EzyGoa Taxi Services — your trusted local taxi partner in Goa. Based in Mapusa, we offer airport transfers, sightseeing tours, and reliable point-to-point rides across Goa.',
   alternates: {
     canonical: 'https://ezygoataxiservices.in/about/',
   },
   openGraph: {
     title: 'About EzyGoa Taxi Services – Mapusa, Goa',
     description:
-      'Your trusted local taxi partner in Goa. 24×7 airport transfers, sightseeing tours, and reliable rides.',
+      'Your trusted local taxi partner in Goa. Airport transfers, sightseeing tours, and reliable rides.',
     url: 'https://ezygoataxiservices.in/about/',
   },
 };
@@ -66,7 +66,7 @@ export default function AboutPage() {
           </nav>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">About EzyGoa Taxi Services</h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            Your trusted local taxi partner in Goa — available 24×7 for every journey.
+            Your trusted local taxi partner in Goa.
           </p>
         </div>
       </section>
@@ -88,14 +88,14 @@ export default function AboutPage() {
                   Our drivers are experienced Goa locals who know every road — from the busy NH66 to the winding lanes of North Goa&rsquo;s villages. Whether you need an early-morning pickup from Mopa International Airport or a leisurely sunset sightseeing tour, EzyGoa is ready.
                 </p>
                 <p>
-                  We operate a carefully maintained fleet of hatchbacks, sedans, MPVs, SUVs, and mini buses — giving you the right vehicle for any group size and any budget. All trips are available 24 hours a day, 7 days a week, 365 days a year.
+                  We operate a carefully maintained fleet of hatchbacks, sedans, MPVs, SUVs, and mini buses — giving you the right vehicle for any group size and any budget.
                 </p>
               </div>
             </div>
             <div className="grid grid-cols-2 gap-4">
               {[
                 { value: '500+', label: 'Happy Passengers' },
-                { value: '24/7', label: 'Always Available' },
+                { value: 'Cash or UPI', label: 'Payment' },
                 { value: '6', label: 'Vehicle Types' },
                 { value: 'Goa', label: 'Full Coverage' },
               ].map((stat) => (
@@ -196,7 +196,7 @@ export default function AboutPage() {
                   <svg className="w-5 h-5 text-brand-gold flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clipRule="evenodd" />
                   </svg>
-                  <span>Available 24 × 7, 365 days a year</span>
+                  <span>Airport, station and local taxi</span>
                 </div>
               </address>
             </div>

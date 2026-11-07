@@ -6,14 +6,14 @@ import GoogleReviews from '@/components/GoogleReviews';
 export const metadata: Metadata = {
   title: 'Contact Us – Book a Taxi in Goa | EzyGoa Taxi Services',
   description:
-    'Contact EzyGoa Taxi Services to book a taxi in Goa. Call +91-7406008393, WhatsApp us, or use our online booking form. Based in Mapusa, available 24×7 across Goa.',
+    'Contact EzyGoa Taxi Services to book a taxi in Goa. Call +91-7406008393, WhatsApp us, or use our online booking form. Based in Mapusa, Goa.',
   alternates: {
     canonical: 'https://ezygoataxiservices.in/contact/',
   },
   openGraph: {
     title: 'Contact EzyGoa Taxi Services – Book a Goa Taxi',
     description:
-      'Book a taxi in Goa via phone, WhatsApp, or our online form. 24×7 service, based in Mapusa.',
+      'Book a taxi in Goa via phone, WhatsApp, or our online form. Based in Mapusa.',
     url: 'https://ezygoataxiservices.in/contact/',
   },
 };
@@ -46,7 +46,6 @@ const localBusinessSchema = {
     latitude: 15.5957,
     longitude: 73.8091,
   },
-  openingHours: 'Mo-Su 00:00-23:59',
   url: 'https://ezygoataxiservices.in',
   sameAs: [
     'https://www.instagram.com/ezygoataxiservices',
@@ -63,7 +62,7 @@ const contactMethods = [
     ),
     title: 'Call Us',
     detail: '+91-7406008393',
-    sub: 'Available 24×7',
+    sub: 'Call to book',
     href: 'tel:+917406008393',
     color: 'bg-brand-blue',
   },
@@ -123,7 +122,7 @@ export default function ContactPage() {
           </nav>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Contact Us</h1>
           <p className="text-white/80 text-lg max-w-2xl">
-            Book a taxi, ask a question, or just say hello. We&rsquo;re available 24×7 for all your Goa travel needs.
+            Book a taxi, ask a question, or just say hello.
           </p>
         </div>
       </section>
@@ -175,14 +174,14 @@ export default function ContactPage() {
                 <div className="space-y-2 text-sm">
                   <div className="flex justify-between">
                     <span className="text-slate-600">Mon – Sun</span>
-                    <span className="font-semibold text-brand-navy">24 Hours</span>
+                    <span className="font-semibold text-brand-navy">Call to confirm</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-600">Public Holidays</span>
-                    <span className="font-semibold text-green-600">Open</span>
+                    <span className="font-semibold text-green-600">Call to confirm</span>
                   </div>
                   <p className="text-xs text-slate-500 mt-3">
-                    We never close. Book any time, day or night.
+                    Pickup times are confirmed when you book.
                   </p>
                 </div>
               </div>
