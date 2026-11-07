@@ -95,7 +95,7 @@ export default function AboutPage() {
             <div className="grid grid-cols-2 gap-4">
               {[
                 { value: 'Airport & Station', label: 'Pickups' },
-                { value: 'Cash or UPI', label: 'Payment' },
+                { value: 'Cash / UPI', label: 'Payment' },
                 { value: '6', label: 'Vehicle Types' },
                 { value: 'Goa', label: 'Full Coverage' },
               ].map((stat) => (
